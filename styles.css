@@ -228,3 +228,43 @@ h2 {
   justify-content: space-between;
   gap: 1rem;
 }
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.books-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* 1 libro por fila en celulares muy chicos */
+  gap: 1.25rem;
+}
+
+@media (min-width: 480px) {
+  .books-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas en celulares normales */
+  }
+}
+
+@media (min-width: 900px) {
+  .books-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr)); /* 5 en la misma línea en PC */
+  }
+}
+
+.poem-text {
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  font-size: clamp(1.05rem, 4vw, 1.35rem);
+}
