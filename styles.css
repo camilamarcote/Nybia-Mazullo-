@@ -138,17 +138,6 @@ h2 {
   border-bottom: 1px dashed var(--border);
 }
 
-.clean-list, .encuentros-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.clean-list li, .encuentros-list li {
-  padding: 0.45rem 0;
-  border-bottom: 1px dashed var(--border);
-}
-
 .poem-box {
   background: var(--surface);
   border: 1px solid var(--border);
