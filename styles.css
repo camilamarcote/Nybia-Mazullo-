@@ -268,3 +268,39 @@ img {
   overflow-wrap: break-word;
   font-size: clamp(1.05rem, 4vw, 1.35rem);
 }
+
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+/* El 5.º libro ocupa las 2 columnas y se centra */
+.books-grid .book-card:nth-child(5) {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc(50% - 0.5rem);
+}
+
+@media (min-width: 900px) {
+  .books-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .books-grid .book-card:nth-child(5) {
+    grid-column: auto;
+    justify-self: stretch;
+    width: auto;
+  }
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
