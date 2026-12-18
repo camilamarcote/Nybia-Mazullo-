@@ -127,13 +127,24 @@ h2 {
   gap: 2rem;
 }
 
-.clean-list, .awards-list {
+.clean-list, .awards-list  {
   list-style: none;
   padding: 0;
   margin: 0;
 }
 
 .clean-list li, .awards-list li {
+  padding: 0.45rem 0;
+  border-bottom: 1px dashed var(--border);
+}
+
+.clean-list, .encuentros-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.clean-list li, .encuentros-list li {
   padding: 0.45rem 0;
   border-bottom: 1px dashed var(--border);
 }
